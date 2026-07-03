@@ -1,0 +1,4 @@
+- [APK packer pipeline](apk-packer.md) — building/signing Android APKs in this sandbox: tool sources, zipalign quirk, stub key-sync rule.
+- [Telegram bot delivery](telegram-bot-delivery.md) — "only 1 of N files arrives" = PTB default write_timeout too short for big uploads; long-poll bot must be deployed for uptime.
+- [APK ownership token gate](apk-token-gate.md) — ".kt source isn't in a compiled APK; check the dex string table for the package/class marker (e.g. network/MrRobotApi)" — lightweight, spoofable by design.
+- [Installer progress-bar honesty](apk-installer-ui.md) — show the bar only during the REAL post-confirm install; no PackageInstaller confirm callback exists, and a dismissed session lingers non-null one poll → debounce 2 polls.

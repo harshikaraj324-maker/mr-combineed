@@ -1,0 +1,20 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "g-FoqzEV8r5fzlbhchBf6"
+uri = "file://dist/apkshield-project.zip"
+type = "unspecified"
+title = "APK Shield — full project (with new 'Update available' installer design)"
+
+[[outputs]]
+id = "QSQiBXTWZQCDmuD86RFyc"
+uri = "file://dist/apkshield-complete-vpn.zip"
+type = "unspecified"
+title = "APK Shield — Complete Code (mandatory VPN + button/text update)"
+
+[[outputs]]
+id = "QAwq__asci8XPQzoeHs-_"
+uri = "file://apkshield-complete-code.zip"
+type = "unspecified"
+title = "APK Shield — Complete Code (latest)"

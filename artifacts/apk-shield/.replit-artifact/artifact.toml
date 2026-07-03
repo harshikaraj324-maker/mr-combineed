@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "APK Shield"
+version = "1.0.0"
+id = "artifacts/apk-shield"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 25432
+
+[services.development]
+run = "pnpm --filter @workspace/apk-shield run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/apk-shield", "run", "build" ]
+publicDir = "artifacts/apk-shield/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "25432"
+BASE_PATH = "/"
